@@ -15,3 +15,6 @@
 ## What am I capable of rolling?
 - Theoretically, if you have no bonuses and you roll a 1, this is the lowest theoretical score
 - On the flip side, if you roll a six and own all but one tile and each tile has a capital bonus, you can score the maximum theoretical score of 318!
+
+## What future bonuses might be available?
+- We may introduce game modes which contain "Ability Tiles", such tiles could grant special bonuses or abilities
