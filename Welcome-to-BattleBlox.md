@@ -1,0 +1,1 @@
+The BattleBlox wiki aims to explain some of the fundamental features of the game; the game will also be updated over time to include explanations of these mechanics
