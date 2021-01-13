@@ -1,4 +1,4 @@
-- Players should try to gain bonus points through games to increase their advantage. 
+- Players should try to gain bonus points throughout games to increase their advantage. 
 - There are several bonuses in the game, and several in development for later too.
 - Bonuses are calculated when you end your turn and roll the dice
 
